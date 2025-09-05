@@ -1,0 +1,103 @@
+body{
+    font-family: sans-serif;
+}
+.navbar{
+    margin: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    width: 130px;
+}
+.nav-div{
+    
+    color:rgb(79, 79, 79) ;
+    list-style: none;
+    font-weight: bold;
+    font-size: 19px;
+    
+    
+}
+.Home{
+    margin-right: 8px;  
+   display: inline-block; 
+} 
+.get-started{
+    display: inline-block;
+}
+.header{
+    font-size: 70px;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: rgb(78, 76, 76);
+    font-weight: bold;
+
+}
+.b{
+    color: rgb(5, 117, 117);
+    padding-left: 40px;
+}
+.t{
+    padding-left: 90px;
+}
+.bouldering-gym{
+    width: 380px;
+    margin: 0px 50px 50px 50px;
+
+}
+.w-i-b{
+    color: rgba(245, 92, 36, 0.976);
+    font-size: 33px;
+    font-weight: bold;
+}
+.w-i-b-p{
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+.p-b{
+    background-color: #087997;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border: 2px solid darkblue;
+
+    margin-bottom: 50px;
+    color: white;
+}
+.e-t{
+    padding-left: 18px;
+    width: 420px;
+}
+.p-c{
+    font-weight: bold;
+}
+.b-s{
+    padding-left: 15px;
+    width: 450px;
+}
+.a-t{
+    font-weight: 700;
+}
+.w-b-i{
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.w-b-{
+    font-size: 34px;
+    color: #087997;
+}
+
+.footer{
+    margin-top: 70px;
+    width: 460px;
+    background-color: #087997;
+    height: 80px;
+    border: 2px solid darkblue ;
+
+}
+.f-p{
+color: white;
+padding-left: 100px;
+padding-top: 15px;
+}
